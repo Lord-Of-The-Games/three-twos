@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# AI tooling artifacts (never commit — keeps AI session logs off GitHub)
+.specstory/
+
+# Claude Code machine-local settings
+.claude/settings.local.json
+
+# Generated standalone build
+dist/
